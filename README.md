@@ -12,7 +12,6 @@ Strona internetowa Vanello. Czysty HTML, CSS i JavaScript, bez narzędzi do budo
 
 ## Do uzupełnienia
 
-- Dane Pavoncelli w stopce obu stron: `[forma prawna, adres, NIP]`
 - Formularz: w `index.html` ustaw `FORM_ENDPOINT` (np. Formspree, Web3Forms albo funkcja w Google Cloud). Dopóki jest pusty, formularz otwiera program pocztowy z wiadomością na kontakt@vanello.pl. Po dodaniu usługi dopisz jej dostawcę w polityce prywatności.
 - Ceny w kalkulatorze: stałe `PRICE_START`, `PRICE_MODULE`, `PRICE_CONNECTION` w `index.html`.
 
